@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1712185_shalin_0.user" name="x_1712185_shalin_0.user">0adc49432fb093500ea6a8aa6fa4e369</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 05:28:02</sys_created_on>
+        <sys_id>46dc49432fb093500ea6a8aa6fa4e36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0adc49432fb093500ea6a8aa6fa4e369</sys_name>
+        <sys_package display_value="Shalini job Portal" source="x_1712185_shalin_0">79dc49432fb093500ea6a8aa6fa4e343</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Shalini job Portal">79dc49432fb093500ea6a8aa6fa4e343</sys_scope>
+        <sys_update_name>sys_embedded_help_role_46dc49432fb093500ea6a8aa6fa4e36c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 05:28:02</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

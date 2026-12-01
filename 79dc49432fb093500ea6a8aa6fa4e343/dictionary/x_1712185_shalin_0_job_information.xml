@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,timeFromCreateToActivate=5000" db_object_id="7e9dcd832fb093500ea6a8aa6fa4e39c" extends="task" label="job information" max_length="40" name="x_1712185_shalin_0_job_information" type="collection"/>
+</database>
